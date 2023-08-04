@@ -1,5 +1,8 @@
 ### General
 
+
+SEE This video first!!!: https://capture.dropbox.com/yVWOzjMrmYBBTsR7
+
 Each month the editors use our [magazine uploader](http://185.36.116.223/magazine-uploader/#/) tool to upload and
 store the content to the legacy bluedot database
 
