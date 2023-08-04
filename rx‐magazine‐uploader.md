@@ -3,7 +3,7 @@
 Each month the editors use our [magazine uploader](http://185.36.116.223/magazine-uploader/#/) tool to upload and
 store the content to the legacy bluedot database
 
-the importer does the following things:``
+the importer does the following things:
 
 During the importing of each issue the editor has to:
 - choose a file to upload
