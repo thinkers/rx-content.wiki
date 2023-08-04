@@ -3,7 +3,7 @@
 Each month the editors use our [magazine uploader](http://185.36.116.223/magazine-uploader/#/) tool to upload and
 store the content to the legacy bluedot database
 
-the importer does the following things:
+the importer does the following things:``
 
 During the importing of each issue the editor has to:
 - choose a file to upload
@@ -45,7 +45,10 @@ eacj article starts with an `<h1 class="_rubrika_ArticleScientific" lang="en-US"
 ```xml
 <h1 class="_rubrika_ArticleScientific" lang="en-US">ΒΙΒΛΙΟΚΡΙΣΙΕΣ</h1>
 
-<h1 class="ArticleScientific_Title"><span class="_bold_italic">Jens-Uwe Franck,</span><i class="_italics"> </i><b class="_bold">Marktordnung durch Haftung. Legitimation, Reichweite und Steuerung der Haftung auf Schadensersatz zur Durchsetzung marktordnenden Rechts, εκδ. Mohr Siebeck (Σειρά Jus Privatum), 2016, σσ. 710</b>.</h1>
+<h1 class="ArticleScientific_Title">
+    <span class="_bold_italic">Jens-Uwe Franck,</span><i class="_italics"> </i>
+    <b class="_bold">Marktordnung durch Haftung. Legitimation, Reichweite und Steuerung der Haftung auf Schadensersatz zur Durchsetzung marktordnenden Rechts, εκδ. Mohr Siebeck (Σειρά Jus Privatum), 2016, σσ. 710</b>.
+</h1>
 ```
 
 
